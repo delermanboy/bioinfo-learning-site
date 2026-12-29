@@ -1,4 +1,4 @@
-[![生信实验室 · 场景模拟 · 方法选择 · 知识图谱](showcase/cover.svg)](https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html)
+[![生信实验室 · 场景模拟 · 方法选择 · 知识图谱](showcase/cover.jpg)](https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html)
 
 # 生信实验室
 
@@ -6,15 +6,21 @@
 
 **[↗ 在线体验](https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 三种学习入口
 
-在「场景模拟」中读完研究背景，选出下一步的分析思路，再对照反馈。遇到陌生概念时，可以转到知识图谱查找它和其他方法的联系。
+| 想解决的问题 | 打开哪里 |
+| --- | --- |
+| 拿到一个研究问题，应该先问什么？ | [场景模拟](https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html#simulator) |
+| 几种方法都听过，怎么区分用途？ | [方法决策器](https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html#decision-tree) |
+| 想把零散概念串起来？ | [知识图谱](https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html#knowledge-map) |
 
 ## 界面预览
 
 | 模拟场景 | 学习入口 |
 | :---: | :---: |
 | [![模拟场景](showcase/detail.jpg)](showcase/detail.jpg) | [![学习入口](showcase/home.jpg)](showcase/home.jpg) |
+
+<sub>封面为主题插画，仅作视觉展示。上方两图为项目界面截图。</sub>
 
 ## 本地运行
 
