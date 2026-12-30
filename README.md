@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html"><img width="100%" src="reel/cover.jpg" alt="生信实验室"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html"><img width="32.8%" src="reel/open.svg" alt="进入实验室"></a><a href="https://delermanboy.github.io/bioinfo-learning-site/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="探索地图"></a><a href="https://delermanboy.github.io/bioinfo-learning-site/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/bioinfo-learning-site/bioinfo-learning-site.html"><img width="32.8%" src="reel/open.svg" alt="进入实验室"></a><a href="https://delermanboy.github.io/bioinfo-learning-site/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="探索地图"></a><a href="https://delermanboy.github.io/delermanboy/watch/bioinfo-learning-site/"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 从一个研究问题出发，练习在不同的分析方法之间做选择。
 
@@ -44,3 +44,7 @@ python -m http.server 8000
 ~~~
 
 打开 [本地页面](http://localhost:8000/bioinfo-learning-site.html)。入口文件为 [`bioinfo-learning-site.html`](bioinfo-learning-site.html)。
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[Python 练习站 ↗](https://delermanboy.github.io/delermanboy/watch/python-exercise/)</sub>
